@@ -1,0 +1,32 @@
+# .gitignore for ELK Terraform deployment
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+tfplan
+destroy.tfplan
+terraform.tfvars
+
+# Generated Helm values
+helm-values/fluentbit-values-generated.yaml
+
+# Sensitive files
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+#Other
+TROUBLESHOOT_FLUENTBIT.md
+LICENSE

@@ -1,0 +1,27 @@
+aws_region   = "<AWS_REGION>"
+cluster_name = "<EKS_CLUSTER_NAME>"
+aws_profile  = "<AWS_CLI_PROFILE>"
+
+# EKS Cluster Configuration
+create_eks_cluster  = true
+cluster_version     = "<EKS_CLUSTER_VERSION>"
+vpc_cidr            = "<VPC_CIDR_BLOCK>"
+node_instance_type  = "<EKS_NODE_INSTANCE_TYPE>"
+node_desired_size   = 2
+node_min_size       = 2
+node_max_size       = 4
+
+logging_namespace = "logging"
+
+elasticsearch_replicas      = 1
+elasticsearch_storage_class = "gp2"
+
+kibana_service_type = "LoadBalancer"
+
+# Optional: Specify Helm chart versions (leave empty for latest)
+elastic_helm_chart_version   = ""
+kibana_helm_chart_version    = ""
+fluentbit_helm_chart_version = ""
+
+# Optional: Enable Bookinfo demo application
+enable_bookinfo_demo = false
