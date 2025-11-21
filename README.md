@@ -380,23 +380,6 @@ This will remove:
 
 **Note**: The EKS cluster itself is NOT destroyed (it's a data source, not managed by this Terraform).
 
-## Cost Considerations
-
-### Resources Created
-
-- **EBS Volumes**: gp2 storage for Elasticsearch (default: 30GB per replica)
-- **Classic/Network Load Balancer**: For Kibana access
-- **EKS Node Group**: Not created (assumes existing cluster)
-
-### Estimated Monthly Cost (ap-northeast-1)
-
-| Resource | Quantity | Cost |
-|----------|----------|------|
-| EBS gp2 (30GB) | 1 | $3.60 |
-| Classic LB | 1 | $20.44 |
-| **Total** | | **~$24/month** |
-
-*Excludes existing EKS cluster costs*
 
 ## Advanced Configuration
 
